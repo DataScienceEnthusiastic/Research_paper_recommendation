@@ -2,6 +2,10 @@
 
 A modern, scalable, and interactive **Research Paper Recommendation & Discovery System** powered by NLP, Dual Feature Vectorization (TF-IDF + Sentence-BERT), Global Clustering, and an interactive Flask/Plotly Web Application.
 
+[![CI](https://github.com/DataScienceEnthusiastic/Research_paper_recommendation/actions/workflows/ci.yml/badge.svg)](https://github.com/DataScienceEnthusiastic/Research_paper_recommendation/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ---
 
 ## 🌟 Key Features
@@ -171,6 +175,8 @@ python scripts/evaluate_system.py
 **Uday Vijay Diware**
 - GitHub: [@DataScienceEnthusiastic](https://github.com/DataScienceEnthusiastic)
 - Repository: [Research_paper_recommendation](https://github.com/DataScienceEnthusiastic/Research_paper_recommendation)
+- LinkedIn: [linkedin.com/in/uday-diware](https://www.linkedin.com/in/uday-diware)
+- Email: udaydiware@gmail.com
 
 ---
 
